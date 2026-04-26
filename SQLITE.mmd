@@ -1,0 +1,36 @@
+erDiagram
+    USERS {
+        int id PK
+        string username
+        int age
+        string gender
+        string password
+        float wallet
+    }
+
+    SELLERS {
+        int id PK
+        string username
+        int age
+        string gender
+        string password
+    }
+
+    PRODUCTS {
+        int id PK
+        int seller_id FK
+        string name
+        float price
+        int stock
+    }
+
+    CART_ITEMS {
+        int id PK
+        int user_id FK
+        int product_id FK
+        int quantity
+    }
+
+    SELLERS ||--o{ PRODUCTS : adds
+    USERS ||--o{ CART_ITEMS : owns
+    PRODUCTS ||--o{ CART_ITEMS : appears_in

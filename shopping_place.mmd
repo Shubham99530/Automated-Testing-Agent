@@ -1,0 +1,8 @@
+flowchart TD
+    A[User / Seller via CLI] --> B[Python ShoppingApp]
+    B --> C[User Functions]
+    B --> D[Seller Functions]
+    B --> E[Cart / Checkout Logic]
+    C --> F[(SQLite Database)]
+    D --> F
+    E --> F
