@@ -46,17 +46,11 @@ A constrained Python + SQLite system that demonstrates:
 
 ## Quick start
 ```bash
-cd agentic_testing_proto
-python -m venv .venv
-source .venv/bin/activate
 pip install -r requirements.txt
-export PYTHONPATH=src
-python -m shopping_app.cli reset-db --db demo.db
-python -m shopping_app.cli run-test "Create a 10% catalog discount on a product priced at 1000, add 2 quantity, verify 1800, checkout" --db demo.db
+python  cli.py reset-db --db demo.db
+python  cli.py run-test "Create a 10% catalog discount on a product priced at 1000, add 2 quantity, verify 1800, checkout" --db demo.db
 ```
 
 ## Notes about OpenAI
 The planner supports an OpenAI-backed path **if** `OPENAI_API_KEY` is present. Otherwise it falls back to a deterministic rule-based parser. This is intentional so the demo can still run offline.
 
-## Blunt architecture truth
-The agent is deliberately narrow. That is a strength, not a weakness. A flashy but weak autonomous agent would hurt the assessment more than help it.
