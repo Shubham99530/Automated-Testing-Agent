@@ -1,0 +1,9 @@
+{
+  "run_id": "run_6822c390ca",
+  "test_case_text": "Create a coupon code SAVE10 and verify redemption during checkout",
+  "unsupported_requests": [
+    "coupon support is not implemented in this prototype"
+  ],
+  "steps": [],
+  "status": "unsupported"
+}
